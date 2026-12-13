@@ -1,5 +1,5 @@
 {
     "notice":true,
     "level":1,
-    "text":"DeepSeek API 现已原生支持网页抓取和联网搜索，实测表明已经完全可以取代现有的Tavily和Jina。\n因此如果您配置AI模型时使用DeepSeek API，那么更新后搜索和网页抓取服务都将自动修改为DeepSeek。\n如果您恋旧，可以自行修改配置文件。感谢支持。"
+    "text":"由于不可抗力因素，FancyConsole已经永远再见了。相关代码已移除，其他不受影响。出现问题请联系我2651557041"
 }
